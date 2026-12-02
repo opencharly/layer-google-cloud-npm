@@ -30,9 +30,7 @@ Canonical files:
 - The candy's `plan:` `check:` steps are the functional evidence: the
   `~/.npm-global/bin/firebase` and `firebase-tools/package.json` file checks,
   and the `firebase --version` stdout match.
-- The `require:` deps pin `layer-google-cloud`, `layer-nodejs`, and
-  `layer-gemini`; the gemini requirement is what keeps a pinned
-  `@google/gemini-cli` from being overwritten.
+- The `require:` deps pin `layer-google-cloud` and `layer-nodejs`.
 
 ## Modify this repo
 

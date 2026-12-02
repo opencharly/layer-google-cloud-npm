@@ -7,15 +7,10 @@ google-cloud-npm:
             NPM_CONFIG_PREFIX (~/.npm-global). The result is verifiable: the
             firebase binary lands in ~/.npm-global/bin, the firebase-tools package
             is unpacked under ~/.npm-global/lib/node_modules, and firebase --version
-            exits cleanly and prints a semantic version. The Gemini CLI is provided
-            by the `gemini` candy (which pins @google/gemini-cli) — this candy
-            requires it rather than re-installing gemini at an unpinned version,
-            so a composing box that also composes `gemini` never has its pinned
-            version overwritten by a `*` install.
+            exits cleanly and prints a semantic version.
         require:
             - '@github.com/opencharly/layer-google-cloud:v2026.272.0132'
             - '@github.com/opencharly/layer-nodejs:v2026.272.0322'
-            - '@github.com/opencharly/layer-gemini:v2026.273.1821'
         plan:
             - check: the firebase binary is installed into the npm global bin directory
               file:
