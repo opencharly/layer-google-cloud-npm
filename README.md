@@ -7,17 +7,14 @@ The Firebase CLI — `firebase` on `PATH` for Google Cloud Node.js tooling.
 which the build installs globally under `NPM_CONFIG_PREFIX` (`~/.npm-global`).
 The result is verifiable: the `firebase` binary lands in `~/.npm-global/bin`, the
 `firebase-tools` package is unpacked under `~/.npm-global/lib/node_modules`, and
-`firebase --version` exits cleanly and prints a semantic version. The Gemini CLI
-is provided by the `gemini` candy — this candy requires it rather than
-re-installing gemini at an unpinned version, so a composing box that also
-composes `gemini` never has its pinned version overwritten by a `*` install.
+`firebase --version` exits cleanly and prints a semantic version.
 
 ## What it provides
 
 | Property | Value |
 |---|---|
 | Layer / candy | `google-cloud-npm` |
-| Requires | `layer-google-cloud`, `layer-nodejs`, `layer-gemini` |
+| Requires | `layer-google-cloud`, `layer-nodejs` |
 | Binary | `~/.npm-global/bin/firebase` |
 | Service / port | none |
 
@@ -53,6 +50,5 @@ firebase deploy          # once authenticated
 - Family skill: `/charly-coder:google-cloud-npm`
 - `/charly-coder:google-cloud` — the Google Cloud SDK dependency
 - `/charly-coder:nodejs` — the Node.js runtime dependency
-- `/charly-coder:gemini` — the Gemini CLI (pinned `@google/gemini-cli`)
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella

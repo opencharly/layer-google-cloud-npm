@@ -11,7 +11,7 @@ description: 'Google Cloud npm packages: the Firebase CLI.
 
 | Property | Value |
 |----------|-------|
-| Dependencies | `google-cloud`, `nodejs`, `gemini` |
+| Dependencies | `google-cloud`, `nodejs` |
 | Install files | `package.json` |
 
 ## Packages
@@ -29,15 +29,12 @@ my-image:
 
 ## Used In Boxes
 
-Not currently used in any enabled boxes. Depends on `google-cloud` + `nodejs`; the
-Gemini CLI is provided by the `gemini` candy (which pins `@google/gemini-cli`), so a
-composing box that also composes `gemini` keeps its pinned version.
+Not currently used in any enabled boxes. Depends on `google-cloud` + `nodejs`.
 
 ## Related Candies
 
 - `/charly-coder:google-cloud` -- Google Cloud SDK dependency
 - `/charly-coder:nodejs` -- Node.js runtime dependency
-- `/charly-coder:gemini` -- the Gemini CLI (pinned `@google/gemini-cli`)
 
 ## When to Use This Skill
 
